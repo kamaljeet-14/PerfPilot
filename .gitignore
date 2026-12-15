@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env*
+.streamlit/secrets.toml
+*.jtl
+!sample_data/baseline.jtl
+!sample_data/current.jtl
+!sample_data/recovery.jtl
+*.log
+*.csv
+!reports/expected.csv
+!reports/comparison.csv
+*.pdf
+!reports/Expected_Report.pdf

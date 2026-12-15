@@ -42,13 +42,13 @@ Run JMeter separately. Choose **Upload JTL files** and supply comma-separated JT
 Percentiles include failures and use linear interpolation. TPS uses each label's first start through its last completion. Stability compares current P95 to baseline. Recovery checks whether an earlier regression returned within the upper tolerance. Missing or zero baselines prevent percentage comparisons.
 
 ## Optional local chat
-
+![PerfPilot overview](https://github.com/kamaljeet-14/PerfPilot/blob/main/perf3img.png)
 Start Ollama on the same machine with a local model installed. Click **Connect / refresh local models**, select a model, then open **Ask PerfPilot**. Try “Why is Payment stable despite failing the SLA?” Recognized status questions use calculated values. Open-ended questions use the model. Chat requires model selection. Core reporting works offline without Ollama.
 
 Transaction chat sends the selected label, calculated summary, question and recent conversation to localhost port 11434. General chat omits run metrics. Optional PDF suggestions cover up to two selected transactions. Treat suggestions as hypotheses. Keep sensitive data out of prompts, reports and commits.
 
 ## Architecture
-
+![PerfPilot overview](https://github.com/kamaljeet-14/PerfPilot/blob/main/perf1img.png)
 ![JMeter results and demo data flow into Python calculations, dashboard, reports and optional Ollama chat](architecture/flow.png)
 
 ## Verification

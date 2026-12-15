@@ -1,0 +1,21 @@
+digraph G {
+graph [bgcolor="#0B1120",pad=0.4,nodesep=0.4,ranksep=0.48]
+node [style="rounded,filled",shape=box,fontname="DejaVu Sans",fontcolor="white",fillcolor="#172D47",color="#437AA0",margin="0.25,0.15"]
+edge [color="#77D4EA",arrowsize=0.7]
+input[label="External JMeter runs\nBaseline / Current / Recovery"]
+demo[label="Synthetic demo\n300,000 samples"]
+parse[label="PerfPilot   /   Streamlit + pandas\nValidate JTL rows and group by transaction"]
+checks[label="Python calculations\nLatency percentiles, TPS and errors\nSLA checks and P95 change",fillcolor="#095D61"]
+charts[label="Plotly dashboard\nCompare runs"]
+chat[label="Ask PerfPilot\nSelected transaction"]
+llm[label="Optional Ollama\nLocal HTTP API",fillcolor="#513E80"]
+exports[label="CSV metrics + PDF report"]
+input->parse
+demo->parse
+parse->checks
+checks->charts
+checks->chat
+charts->exports
+chat->llm [dir=both,style=dashed]
+llm->exports [style=dashed]
+}
